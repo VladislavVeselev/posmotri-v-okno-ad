@@ -53,9 +53,10 @@ ol {
 .content {
   display: flex;
   align-items: flex-end;
+  justify-content: center;
   gap: 30px;
   inline-size: 1140px;
-  block-size: 100%;
+  /* Убираем block-size: 100%, чтобы контент не растягивался */
 }
 
 /* ==========================================================
@@ -223,7 +224,7 @@ ol {
   flex-direction: column;
   gap: 26px;
   flex-grow: 1;
-  block-size: 100%;
+  /* Убираем block-size: 100% */
   min-inline-size: 0;
 }
 
